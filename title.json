@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "project": "SuperVolleyballRecomp",
+  "version": "0.1.0",
+  "ui": "recomp-ui",
+  "programs": [
+    {
+      "target": "SuperVolleyballRecomp",
+      "name": "Super Volleyball",
+      "prefix": "super_volleyball",
+      "game": "game",
+      "rom": "game.bin",
+      "cover": "segagenesisrecomp/logo.png",
+      "sources": [
+        "game/super_volleyball_spec.c",
+        "game/super_volleyball_video.c"
+      ],
+      "cartridge": {
+        "crc32": "85102799",
+        "sha256": "f5f29110397f62c9f0d7dc5a23714a112865e5603fc5e3969fb3006655a548b7",
+        "size": 262144,
+        "serial": "GM T-30016 -00"
+      },
+      "mods": []
+    }
+  ]
+}

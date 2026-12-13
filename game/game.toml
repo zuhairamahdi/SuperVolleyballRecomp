@@ -1,0 +1,29 @@
+[game]
+output_prefix = "super_volleyball"
+jump_table_autodiscovery = true
+
+[ram_layout]
+initial_ssp = 0x00FF8000
+vbla_stack = 0x00FF8000
+intr_stack = 0x00FF8000
+
+[functions]
+extra = [0x000206, 0x00039E, 0x000694]
+
+# The task dispatcher switches guest stacks and uses RTS to resume a task.
+[[widescreen_site]]
+addr = 0x000906
+kind = "game_hook"
+
+# Horizontal visibility branches in the actor update and SAT builder.
+[[widescreen_site]]
+addr = 0x003CDA
+kind = "game_hook"
+
+[[widescreen_site]]
+addr = 0x003D06
+kind = "game_hook"
+
+[[widescreen_site]]
+addr = 0x000B20
+kind = "game_hook"

@@ -1,0 +1,12 @@
+/build/
+/build-*/
+/engine-cache/
+*.bin
+*.md5
+*.smd
+*.gen
+*.srm
+*.sav
+*.state
+*.replay
+*.log
